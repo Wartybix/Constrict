@@ -1,0 +1,716 @@
+# Azerbaijani translation for Constrict.
+# Copyright (C) 2026 Constrict's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Constrict package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Constrict main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/Constrict/-/issues\n"
+"POT-Creation-Date: 2026-10-06 21:28+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/io.github.wartybix.Constrict.desktop.in:2 data/io.github.wartybix.Constrict.metainfo.xml.in:8 src/window.blp:16 src/window.blp:42 src/window.blp:104 src/window.py:410
+msgid "Constrict"
+msgstr "Constrict"
+
+#: data/io.github.wartybix.Constrict.desktop.in:3
+msgid "Video Compressor"
+msgstr "Video sıxıcısı"
+
+#: data/io.github.wartybix.Constrict.desktop.in:4 data/io.github.wartybix.Constrict.metainfo.xml.in:9
+msgid "Compress videos to target sizes"
+msgstr "Videoları hədəf ölçülərə sıxın"
+
+#: data/io.github.wartybix.Constrict.desktop.in:10
+msgid "Compress;Video;Movie;Film;Clip;"
+msgstr "Sıx;Kompressiya;Video;Film;Klip;Compress;Video;Movie;Film;Clip;"
+
+#: data/io.github.wartybix.Constrict.desktop.in:20
+msgid "New Window"
+msgstr "Yeni pəncərə"
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:11
+msgid "Constrict compresses your videos to your chosen file size — useful for uploading to services with specific file size limits. No more relying on online services for video compression, or the manual trial-and-error of re-encoding at various bitrates yourself."
+msgstr "Constrict videolarınızı seçdiyiniz fayl ölçüsünə qədər sıxır — fayl ölçüsü məhdudiyyəti olan xidmətlərə yükləmək üçün əlverişlidir. Video sıxmaq üçün onlayn xidmətlərə və ya müxtəlif bit sürətləri ilə əl ilə sınaqdan keçirməyə ehtiyac qalmır."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:13
+msgid "Features include:"
+msgstr "İmkanlar:"
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:15
+msgid "An intuitive, easy to use interface."
+msgstr "Aydın və asan interfeys."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:16
+msgid "Automatic calculation of average bitrate (ABR), resolution, framerate, and audio quality each video is re-encoded with to meet the target file size."
+msgstr "Hədəf fayl ölçüsünə çatmaq üçün hər videonun orta bit sürətinin (ABR), ayırdetməsinin, kadr sürətinin və səs keyfiyyətinin avtomatik hesablanması."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:18
+msgid "Bulk compression of multiple videos to one output directory."
+msgstr "Bir neçə videonun bir çıxış kataloquna toplu sıxılması."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:19
+msgid "Customization of framerate limits, to ensure a clearer or smoother image."
+msgstr "Daha aydın və ya daha axıcı görüntü üçün kadr sürəti hədlərinin fərdiləşdirilməsi."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:20
+msgid "A choice of codecs to encode output files with, including H.264, HEVC, AV1, and VP9."
+msgstr "H.264, HEVC, AV1 və VP9 daxil olmaqla çıxış faylları üçün kodek seçimi."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:22
+msgid "The app attempts to retain as much audiovisual quality as possible for the file size given. However, extremely steep reductions in file size can cause significant loss of quality in the output file, and sometimes compression may not be possible at all. All processing is done locally — and as such, compression speeds are only as fast as your hardware allows."
+msgstr "Tətbiq verilən fayl ölçüsündə mümkün qədər çox görüntü və səs keyfiyyətini saxlamağa çalışır. Lakin fayl ölçüsünün həddən artıq azaldılması çıxış faylında xeyli keyfiyyət itkisinə səbəb ola bilər və bəzən sıxma ümumiyyətlə mümkün olmaya bilər. Bütün emal yerli aparılır, ona görə sıxma sürəti yalnız aparatınızın imkanı qədərdir."
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:61
+msgid "Source videos queued for compression"
+msgstr "Sıxma növbəsindəki mənbə videolar"
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:65
+msgid "The application mid-compression"
+msgstr "Tətbiq sıxma zamanı"
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:69
+msgid "A mobile friendly UI"
+msgstr "Mobil cihazlara uyğun interfeys"
+
+#: data/io.github.wartybix.Constrict.metainfo.xml.in:73
+msgid "Compression settings in the mobile friendly UI"
+msgstr "Mobil interfeysdə sıxma tənzimləmələri"
+
+#: data/io.github.wartybix.Constrict.gschema.xml.in:31 src/window.blp:132
+msgid "Framerate Limit"
+msgstr "Kadr sürəti həddi"
+
+#: data/io.github.wartybix.Constrict.gschema.xml.in:32
+msgid "Limits framerates of compressed videos automatically, or to 30 FPS or 60 FPS."
+msgstr "Sıxılmış videoların kadr sürətini avtomatik, 30 FPS və ya 60 FPS ilə məhdudlaşdırır."
+
+#: data/io.github.wartybix.Constrict.gschema.xml.in:38
+msgid "Video Codec"
+msgstr "Video kodeki"
+
+#: data/io.github.wartybix.Constrict.gschema.xml.in:39
+msgid "The codec used to encode with during compression"
+msgstr "Sıxma zamanı kodlaşdırmada istifadə edilən kodek"
+
+#. TRANSLATORS: {} represents the attempt number.
+#: src/attempt_fail_box.py:52 src/current_attempt_box.py:42 src/current_attempt_box.py:66
+#, python-brace-format
+msgid "Attempt {}"
+msgstr "Cəhd {}"
+
+#. TRANSLATORS: this is an abbreviation of 'High Quality'
+#: src/attempt_fail_box.py:55 src/current_attempt_box.py:70
+msgid "HQ"
+msgstr "YK"
+
+#. TRANSLATORS: this is an abbreviation of 'Low Quality'
+#: src/attempt_fail_box.py:58 src/current_attempt_box.py:73
+msgid "LQ"
+msgstr "AK"
+
+#. TRANSLATORS:
+#. {res_fps} represents a resolution + framerate (e.g. '1080p@30').
+#. {audio_quality} represents audio quality (i.e. 'HQ' or 'LQ').
+#: src/attempt_fail_box.py:68 src/current_attempt_box.py:83
+#, python-brace-format
+msgid "{res_fps}, {audio_quality} audio"
+msgstr "{res_fps}, {audio_quality} səs"
+
+#. TRANSLATORS: {vid_br} represents an integer.
+#. {vid_br_unit} represents a bitrate unit, like 'kbps'.
+#. {extra_details} will either display resolution/FPS and audio quality
+#. details, or just resolution/FPS if the video has no audio streams.
+#: src/attempt_fail_box.py:78
+#, python-brace-format
+msgid "{vid_br} {vid_br_unit} ({extra_details})"
+msgstr "{vid_br} {vid_br_unit} ({extra_details})"
+
+#. TRANSLATORS: This is the SI unit for 'kilobits per second'.
+#: src/attempt_fail_box.py:81 src/current_attempt_box.py:95
+msgid "kbps"
+msgstr "kb/san"
+
+#. TRANSLATORS: {size} represents an integer. {unit} represents a
+#. file size unit like 'MiB'.
+#: src/attempt_fail_box.py:92
+#, python-brace-format
+msgid "Compressed file size was too large ({size} {unit})"
+msgstr "Sıxılmış faylın ölçüsü çox böyük idi ({size} {unit})"
+
+#. TRANSLATORS: this is the SI unit for 'mebibyte'.
+#: src/attempt_fail_box.py:95 src/attempt_fail_box.py:105 src/sources_row.py:508 src/sources_row.py:537 src/sources_row.py:540 src/sources_row.py:555 src/window.py:256
+msgid "MiB"
+msgstr "MiB"
+
+#. TRANSLATORS: {size} represents an integer. {unit} represents a
+#. file size unit like 'MiB'.
+#: src/attempt_fail_box.py:102
+#, python-brace-format
+msgid "Compressed file size was too small ({size} {unit})"
+msgstr "Sıxılmış faylın ölçüsü çox kiçik idi ({size} {unit})"
+
+#: src/constrict_utils.py:821
+msgid "Constrict: Could not read input file. Was it moved or deleted before compression?"
+msgstr "Constrict: giriş faylını oxumaq mümkün olmadı. O, sıxmadan əvvəl köçürülüb və ya silinib?"
+
+#: src/constrict_utils.py:845
+msgid "Constrict: Could not retrieve video properties. Source video may be missing or corrupted."
+msgstr "Constrict: videonun xüsusiyyətlərini almaq mümkün olmadı. Mənbə video yoxdur və ya zədələnib."
+
+#. This should never happen if a unique file name has been passed to
+#. this function as file_output.
+#: src/constrict_utils.py:852
+msgid "Constrict: Could not create exported file. A file with the reserved name already exists."
+msgstr "Constrict: ixrac faylını yaratmaq mümkün olmadı. Bu adlı fayl artıq mövcuddur."
+
+#: src/constrict_utils.py:854
+msgid "Constrict: Could not create exported file. There are insufficient permissions to create a file at the requested export path."
+msgstr "Constrict: ixrac faylını yaratmaq mümkün olmadı. İstənilən ixrac yolunda fayl yaratmaq üçün icazə kifayət etmir."
+
+#: src/constrict_utils.py:921
+msgid "Constrict: Video bitrate got too low (<5 kbps). The target size may be too low for this file."
+msgstr "Constrict: videonun bit sürəti çox aşağı düşdü (<5 kb/san). Hədəf ölçü bu fayl üçün çox kiçik ola bilər."
+
+#: src/constrict_utils.py:966
+msgid "Constrict: Cannot read output file. Was it moved or deleted mid-compression?"
+msgstr "Constrict: çıxış faylını oxumaq olmur. O, sıxma zamanı köçürülüb və ya silinib?"
+
+#. TRANSLATORS: please use U+2026 Horizontal ellipsis (…) instead of '...', if applicable to your language.
+#: src/current_attempt_box.blp:24
+msgid "Initializing…"
+msgstr "Hazırlanır…"
+
+#. TRANSLATORS: {vid_br} represents an integer.
+#. {vid_br_unit} represents a bitrate unit, like 'kbps'.
+#. {extra_details} will either display resolution/FPS and audio quality
+#. details, or just resolution/FPS if the video has no audio streams.
+#: src/current_attempt_box.py:92
+#, python-brace-format
+msgid "Compressing to {vid_br} {vid_br_unit} ({extra_details})"
+msgstr "{vid_br} {vid_br_unit} sürətinə sıxılır ({extra_details})"
+
+#. Acknowledgements: thank you to Nautilus for the ideas on where to set
+#. different thresholds for which time unit(s) to display. Particularly
+#. the 4 hour mark where minutes should no longer be displayed.
+#. https://gitlab.gnome.org/GNOME/nautilus/-/blob/af7e419eaa7e167ecbc059d51e06e72e11a2f1c8/src/nautilus-file-operations.c
+#. TRANSLATORS: {} represents the progress percentage value.
+#: src/current_attempt_box.py:122
+#, python-brace-format
+msgid "{} %"
+msgstr "{} %"
+
+#. TRANSLATORS: {} represents the progress percentage.
+#: src/current_attempt_box.py:128
+#, python-brace-format
+msgid "{} — Almost done"
+msgstr "{} — Demək olar, hazırdır"
+
+#. TRANSLATORS: {} represents an integer.
+#. Used as part of a larger string, like:
+#. '5% -- About 30 seconds left'
+#: src/current_attempt_box.py:136
+#, python-brace-format
+msgid "{} second"
+msgid_plural "{} seconds"
+msgstr[0] "{} saniyə"
+msgstr[1] "{} saniyə"
+
+#. TRANSLATORS: {} represents an integer.
+#. Used as part of a larger string, like:
+#. '10% -- About 30 minutes left'
+#. TRANSLATORS: {} represents an integer. Used as part of a
+#. larger string, like:
+#. '10% -- About 2 hours, 30 minutes left'
+#: src/current_attempt_box.py:143 src/current_attempt_box.py:156
+#, python-brace-format
+msgid "{} minute"
+msgid_plural "{} minutes"
+msgstr[0] "{} dəqiqə"
+msgstr[1] "{} dəqiqə"
+
+#. TRANSLATORS: {} represents an integer. Used as part of a
+#. larger string, like:
+#. '10% -- About 2 hours, 30 minutes left'
+#: src/current_attempt_box.py:151 src/current_attempt_box.py:165
+#, python-brace-format
+msgid "{} hour"
+msgid_plural "{} hours"
+msgstr[0] "{} saat"
+msgstr[1] "{} saat"
+
+#. TRANSLATORS: {percentage} represents the progress percentage.
+#. {time_shown} represents a string showing the estimated time to
+#. completion (like '50 minutes').
+#: src/current_attempt_box.py:171
+#, python-brace-format
+msgid "{percentage} — About {time_shown} left"
+msgstr "{percentage} — Təxminən {time_shown} qalıb"
+
+#: src/drag_overlay.blp:14
+msgid "Drop Videos to Import"
+msgstr "İdxal etmək üçün videoları buraxın"
+
+#: src/error_dialog.blp:5
+msgid "Compression Error"
+msgstr "Sıxma xətası"
+
+#: src/error_dialog.blp:16
+msgid "Details"
+msgstr "Təfərrüatlar"
+
+#: src/error_dialog.blp:19
+msgid "Copy Details"
+msgstr "Təfərrüatları kopyala"
+
+#. TRANSLATORS: {} represents the filename of the video with the
+#. error.
+#: src/error_dialog.py:47
+#, python-brace-format
+msgid "There was a problem compressing “{}”"
+msgstr "“{}” sıxılarkən problem yarandı"
+
+#: src/error_dialog.py:69
+msgid "Details copied to clipboard"
+msgstr "Təfərrüatlar mübadilə buferinə kopyalandı"
+
+#: src/gtk/shortcuts-dialog.blp:6
+msgctxt "shortcut window"
+msgid "Video Management"
+msgstr "Videoların idarə edilməsi"
+
+#: src/gtk/shortcuts-dialog.blp:9
+msgctxt "shortcut window"
+msgid "Open"
+msgstr "Aç"
+
+#: src/gtk/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Export"
+msgstr "İxrac et"
+
+#: src/gtk/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Toggle Settings Pane"
+msgstr "Tənzimləmələr panelini aç/bağla"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Qısayolları göstər"
+
+#: src/gtk/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Pəncərəni bağla"
+
+#: src/gtk/shortcuts-dialog.blp:38
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/gtk/shortcuts-dialog.blp:43
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Seçimləri göstər"
+
+#. TRANSLATORS: used in parentheses for the default suffix of exported
+#. files.
+#: src/main.py:88
+msgid "compressed"
+msgstr "sıxılmış"
+
+#. TRANSLATORS: Braces represent the name of the repository (e.g. 8mb)
+#. This string is a heading of a list of names (i.e. credits section)
+#: src/main.py:186
+#, python-brace-format
+msgid "‘{}’ repository by"
+msgstr "‘{}’ anbarının müəllifi:"
+
+#. TRANSLATORS: This string is a heading of a list of names (i.e. credits section)
+#: src/main.py:194
+msgid "Circular progress indicator design by"
+msgstr "Dairəvi irəliləyiş göstəricisinin dizaynı:"
+
+#. TRANSLATORS: This string is a heading of a list of names (i.e. credits section)
+#: src/main.py:199
+msgid "Drag overlay design by"
+msgstr "Sürüşdürmə örtüyünün dizaynı:"
+
+#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
+#: src/main.py:206
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/preferences_dialog.blp:5
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: src/preferences_dialog.blp:10
+msgid "Hardware Acceleration"
+msgstr "Aparat sürətləndirməsi"
+
+#: src/preferences_dialog.blp:13
+msgid "GPU Encoding"
+msgstr "GPU ilə kodlaşdırma"
+
+#: src/preferences_dialog.blp:14
+msgid "Use the GPU to speed up encoding when available"
+msgstr "Mümkün olduqda kodlaşdırmanı sürətləndirmək üçün GPU-dan istifadə et"
+
+#: src/preferences_dialog.blp:19
+msgid "Exported Video Suffix"
+msgstr "İxrac edilmiş videonun şəkilçisi"
+
+#: src/preferences_dialog.blp:22
+msgid "Custom Suffix"
+msgstr "Fərdi şəkilçi"
+
+#. TRANSLATORS: {} represents a resolution, like '360p'.
+#: src/preferences_dialog.py:43
+#, python-brace-format
+msgid "Hardware acceleration is only used if your GPU supports encoding with the selected video codec. Additionally, it’s only used when compressing to {} or higher, with “Extra Quality” disabled."
+msgstr "Aparat sürətləndirməsi yalnız GPU-nuz seçilmiş video kodeki ilə kodlaşdırmanı dəstəklədikdə istifadə olunur. Bundan başqa, o, yalnız “Əlavə keyfiyyət” deaktiv olduqda və {} və ya daha yuxarı ayırdetməyə sıxarkən istifadə olunur."
+
+#: src/preferences_dialog.py:49
+#, python-brace-format
+msgid "Used in file names for exported videos, between the base name and extension. If the custom suffix is left empty, the default suffix of “{}” will be used."
+msgstr "İxrac edilmiş videoların fayl adında əsas adla uzantı arasında istifadə olunur. Fərdi şəkilçi boş saxlanılsa, standart “{}” şəkilçisi istifadə olunacaq."
+
+#: src/preferences_dialog.py:71
+msgid "Changes applied"
+msgstr "Dəyişikliklər tətbiq edildi"
+
+#: src/sources_list_box.blp:9
+msgid "Add Vide_os…"
+msgstr "_Videolar əlavə et…"
+
+#: src/sources_row.blp:6
+msgid "Move _Up"
+msgstr "_Yuxarı köçür"
+
+#: src/sources_row.blp:7
+msgid "Move _Down"
+msgstr "_Aşağı köçür"
+
+#: src/sources_row.blp:10
+msgid "_Remove"
+msgstr "_Sil"
+
+#: src/sources_row.blp:44 src/sources_row.blp:57 src/sources_row.py:458
+msgid "View Error Details"
+msgstr "Xətanın təfərrüatlarına bax"
+
+#: src/sources_row.blp:63
+msgid "Cannot load video. It may be missing or corrupted."
+msgstr "Videonu yükləmək olmur. O, yoxdur və ya zədələnib."
+
+#: src/sources_row.blp:100
+msgid "View Compression Progress"
+msgstr "Sıxmanın gedişinə bax"
+
+#: src/sources_row.blp:128
+msgid "More Details"
+msgstr "Digər təfərrüatlar"
+
+#: src/sources_row.blp:147
+msgid "Show File Location"
+msgstr "Faylın yerini göstər"
+
+#: src/sources_row.blp:159
+msgid "View More"
+msgstr "Daha çoxuna bax"
+
+#: src/sources_row.py:481 src/window.blp:137 src/window.blp:200 src/window.blp:240
+msgid "More Information"
+msgstr "Daha çox məlumat"
+
+#. TRANSLATORS: {size} represents a file size value in MB.
+#. {unit} represents a file size unit, like 'MiB'.
+#: src/sources_row.py:505
+#, python-brace-format
+msgid "Video compressed to {size} {unit}."
+msgstr "Video {size} {unit} ölçüsünə sıxıldı."
+
+#. TRANSLATORS: {original_size} and {target_size} represent
+#. integers. {unit_original} and {unit_target} represent file
+#. size units, like 'MB'.
+#: src/sources_row.py:533
+#, python-brace-format
+msgid "Video file size ({original_size} {unit_original}) already meets the target size ({target_size} {unit_target})."
+msgstr "Videonun ölçüsü ({original_size} {unit_original}) artıq hədəf ölçüyə ({target_size} {unit_target}) uyğundur."
+
+#. TRANSLATORS: {size} represents an integer. {unit} represents
+#. a file size unit like 'MB'.
+#: src/sources_row.py:553
+#, python-brace-format
+msgid "Target size ({size} {unit}) is too low for this file."
+msgstr "Hədəf ölçü ({size} {unit}) bu fayl üçün çox kiçikdir."
+
+#: src/window.blp:6
+msgid "_New Window"
+msgstr "_Yeni pəncərə"
+
+#: src/window.blp:9
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: src/window.blp:10
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: src/window.blp:11
+msgid "_About Constrict"
+msgstr "Constrict _haqqında"
+
+#: src/window.blp:49 src/window.blp:111
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: src/window.blp:75
+msgid "Compress Videos"
+msgstr "Videoları sıx"
+
+#: src/window.blp:76
+msgid "Drag and drop videos here"
+msgstr "Videoları bura sürüşdürüb buraxın"
+
+#: src/window.blp:78
+msgid "_Open…"
+msgstr "_Aç…"
+
+#: src/window.blp:158
+msgid "_Automatic"
+msgstr "_Avtomatik"
+
+#: src/window.blp:160
+msgid "Use the highest framerate without sacrificing resolution"
+msgstr "Ayırdetmədən itirmədən ən yüksək kadr sürətindən istifadə et"
+
+#: src/window.blp:172
+msgid "Ensure higher image clarity"
+msgstr "Daha yüksək görüntü aydınlığını təmin et"
+
+#: src/window.blp:184
+msgid "Ensure smoother motion"
+msgstr "Daha axıcı hərəkəti təmin et"
+
+#: src/window.blp:195
+msgid "Encoding Options"
+msgstr "Kodlaşdırma seçimləri"
+
+#: src/window.blp:220
+msgid "_Video Codec"
+msgstr "_Video kodeki"
+
+#: src/window.blp:228
+msgid "Extra _Quality"
+msgstr "Əlavə _keyfiyyət"
+
+#: src/window.blp:230
+msgid "Increase image quality at the cost of compression time"
+msgstr "Sıxma vaxtı hesabına görüntü keyfiyyətini artır"
+
+#: src/window.blp:235
+msgid "Advanced Options"
+msgstr "Əlavə seçimlər"
+
+#: src/window.blp:260
+msgid "_Tolerance (%)"
+msgstr "_Yol verilən fərq (%)"
+
+#: src/window.blp:262
+msgid "How far end file sizes can be below target"
+msgstr "Son fayl ölçüsünün hədəfdən nə qədər az ola biləcəyi"
+
+#: src/window.blp:286
+msgid "Toggle Settings Pane"
+msgstr "Tənzimləmələr panelini aç/bağla"
+
+#: src/window.blp:296
+msgid "Issues with video sources — fix before compressing"
+msgstr "Mənbə videolarda problem var — sıxmadan əvvəl düzəldin"
+
+#: src/window.blp:322
+msgid "Video Sources"
+msgstr "Mənbə videolar"
+
+#: src/window.blp:326
+msgid "_Clear All"
+msgstr "Hamısını _təmizlə"
+
+#: src/window.blp:347
+msgid "_Export To…"
+msgstr "Bura _ixrac et…"
+
+#: src/window.blp:363
+msgid "_Cancel…"
+msgstr "_İmtina et…"
+
+#. TRANSLATORS: 'FPS' meaning 'frames per second'.
+#. {} represents the FPS value, for example 30 or 60.
+#: src/window.py:230
+#, python-brace-format
+msgid "{} FPS"
+msgstr "{} FPS"
+
+#. TRANSLATORS: FPS meaning 'frames per second'. {} represents an
+#. integer.
+#: src/window.py:238
+#, python-brace-format
+msgid "Videos compressed to low bitrates may be capped to {} FPS, regardless of the option set."
+msgstr "Aşağı bit sürətinə sıxılan videolar, seçilmiş variantdan asılı olmayaraq, {} FPS ilə məhdudlaşdırıla bilər."
+
+#: src/window.py:243
+msgid ""
+"H.264 is recommended for resolutions up to 1080p.\n"
+"\n"
+"H.265 (HEVC), AV1, and VP9, are optimized for resolutions of 1080p and higher."
+msgstr ""
+"1080p-yə qədər ayırdetmə üçün H.264 tövsiyə olunur.\n"
+"\n"
+"H.265 (HEVC), AV1 və VP9 1080p və daha yüksək ayırdetmələr üçün optimallaşdırılıb."
+
+#. TRANSLATORS: {} represents an integer.
+#: src/window.py:251
+#, no-python-format, python-brace-format
+msgid "Decreasing the tolerance maximizes image quality by reducing how much compressed file sizes can be under target. However, this can increase the number of attempts needed to meet the target, increasing compression time. A tolerance of {} % or more is recommended."
+msgstr "Yol verilən fərqin azaldılması sıxılmış faylın hədəfdən nə qədər kiçik ola biləcəyini azaltmaqla görüntü keyfiyyətini artırır. Lakin bu, hədəfə çatmaq üçün lazım olan cəhdlərin sayını və sıxma vaxtını artıra bilər. {} % və ya daha çox fərq tövsiyə olunur."
+
+#. TRANSLATORS: {} represents a file size unit (e.g. 'MiB')
+#: src/window.py:259
+#, python-brace-format
+msgid "Target _Size ({})"
+msgstr "Hədəf _ölçü ({})"
+
+#. TRANSLATORS: {} represents the file name of the video currently
+#. being processed.
+#: src/window.py:382
+#, python-brace-format
+msgid "Processing “{}”"
+msgstr "“{}” emal edilir"
+
+#. TRANSLATORS: {index} represents the index of
+#. the video currently being processed. {total} represents the total
+#. number of videos being processed.
+#: src/window.py:390
+#, python-brace-format
+msgid "{index}/{total} Video Processed"
+msgid_plural "{index}/{total} Videos Processed"
+msgstr[0] "{index}/{total} video emal edildi"
+msgstr[1] "{index}/{total} video emal edildi"
+
+#. TRANSLATORS: {} represents the path of the directory being
+#. exported to.
+#: src/window.py:400
+#, python-brace-format
+msgid "Exporting to {}"
+msgstr "{} yerinə ixrac edilir"
+
+#. TRANSLATORS: {} represents the name of a video file.
+#: src/window.py:413
+#, python-brace-format
+msgid "“{}” Queued"
+msgstr "“{}” növbədədir"
+
+#. TRANSLATORS: {} represents the number of files queued.
+#: src/window.py:417
+#, python-brace-format
+msgid "{} Video Queued"
+msgid_plural "{} Videos Queued"
+msgstr[0] "{} video növbədədir"
+msgstr[1] "{} video növbədədir"
+
+#: src/window.py:553
+msgid "Stop Compression?"
+msgstr "Sıxma dayandırılsın?"
+
+#. TRANSLATORS: {} represents the filename of the video currently
+#. being compressed.
+#: src/window.py:556
+#, python-brace-format
+msgid "Progress made compressing “{}” will be permanently lost"
+msgstr "“{}” faylının sıxılmasında görülən iş həmişəlik itəcək"
+
+#: src/window.py:562
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: src/window.py:563
+msgid "_Stop"
+msgstr "_Dayandır"
+
+#: src/window.py:617
+msgid "Compression Complete"
+msgstr "Sıxma bitdi"
+
+#. TRANSLATORS: {} represents the filename of the video that
+#. has been processed.
+#: src/window.py:623
+#, python-brace-format
+msgid "“{}” processed"
+msgstr "“{}” emal edildi"
+
+#. TRANSLATORS: {} represents the number of files that have been
+#. processed.
+#: src/window.py:628
+#, python-brace-format
+msgid "{} file processed"
+msgid_plural "{} files processed"
+msgstr[0] "{} fayl emal edildi"
+msgstr[1] "{} fayl emal edildi"
+
+#: src/window.py:641
+msgid "Open Export Directory"
+msgstr "İxrac kataloqunu aç"
+
+#: src/window.py:717
+msgid "Videos are being compressed"
+msgstr "Videolar sıxılır"
+
+#: src/window.py:737
+msgid "Analyzing…"
+msgstr "Təhlil edilir…"
+
+#. TRANSLATORS: {} represents the filename of the video with
+#. the error.
+#: src/window.py:832
+#, python-brace-format
+msgid "Error compressing “{}”"
+msgstr "“{}” sıxılarkən xəta"
+
+#: src/window.py:835
+msgid "View _Details"
+msgstr "_Təfərrüatlara bax"
+
+#: src/window.py:874
+msgid "Compression complete"
+msgstr "Sıxma bitdi"
+
+#. TRANSLATORS: {} is the description of a mime type.
+#: src/window.py:985
+#, python-brace-format
+msgid "Unknown video format “{}”"
+msgstr "Naməlum video formatı: “{}”"
+
+#: src/window.py:1016
+msgid "Videos"
+msgstr "Videolar"
+
+#: src/window.py:1019
+msgid "Pick Videos"
+msgstr "Videolar seçin"
